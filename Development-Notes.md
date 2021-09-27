@@ -100,7 +100,7 @@ public class MainActivity extends AppCompatActivity {
 }
 ```
 
-## 8桁色
+### 8桁色
 
 通常、色を指定する場合は黒色であれば#000000のように6桁の16進数で指定します。
 
@@ -111,7 +111,7 @@ public class MainActivity extends AppCompatActivity {
 例えば、Alpha値=0.25, 0.50, 0.75, 1.00相当の8桁色指定は
 #3F000000, #7F000000, #BF000000, #FF000000となります。
 
-### 静的に実装する場合
+#### 静的に実装する場合
 
 静的に実装する場合はViewのbackground属性にさきほどの8桁色指定をします。
 以下がサンプルコード・サンプル画像です。
@@ -177,7 +177,7 @@ public class MainActivity extends AppCompatActivity {
 
 ```
 
-### 動的に実装する場合
+#### 動的に実装する場合
 
 動的に実装する場合はさきほどの8桁色指定をViewオブジェクトのsetBackgourndColorメソッドの引数に渡します。
 
